@@ -10,4 +10,4 @@
 
 ## 关联案例
 
-[2026-11-28 · 两次蓝屏分别为 0xD1 和 0x3B，待现场复测](../../../reports/2026/2026-11-28-memory-heatsink-bsod/report.md) · [项目索引](../../../README.md)
+[2026-11-28 · 两次蓝屏分别为 0xD1 和 0x3B，待现场复测](../../../reports/2026/2026-11-28-memory-heatsink-bsod/report.md) · [项目索引](../../../INDEX.md)

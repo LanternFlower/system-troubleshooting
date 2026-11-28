@@ -1,6 +1,6 @@
 # 加装内存散热后连续两天蓝屏
 
-**状态**　排查中。参见[问题档案](../../../issues/windows/bsod/after-memory-heatsink.md)和[项目索引](../../../README.md)。
+**状态**　排查中。参见[问题档案](../../../issues/windows/bsod/after-memory-heatsink.md)和[项目索引](../../../INDEX.md)。
 
 ## 环境与现场反馈
 
