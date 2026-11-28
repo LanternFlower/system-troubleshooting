@@ -7,6 +7,14 @@
 | Windows · 启动蓝屏 `0x74` | [BAD_SYSTEM_CONFIG_INFO 排查入口](issues/windows/boot/0x74-bad-system-config-info.md) | [2026-11-28 · SECURITY 配置单元加载失败，已验收](reports/2026/2026-11-28-windows-0x74-security-hive/report.md) |
 | Windows · 加装内存散热后反复蓝屏 | [拆机后出现不同停止码](issues/windows/bsod/after-memory-heatsink.md) | [2026-11-28 · 两份转储，排查中](reports/2026/2026-11-28-memory-heatsink-bsod/report.md) |
 
+## 按蓝屏停止码查报告
+
+| 停止码 | 名称 | 案例与进展 |
+| --- | --- | --- |
+| **`0x74`** | `BAD_SYSTEM_CONFIG_INFO` | [11 月 28 日 · SECURITY 加载失败，启动已恢复](reports/2026/2026-11-28-windows-0x74-security-hive/report.md) |
+| **`0xD1`** | `DRIVER_IRQL_NOT_LESS_OR_EQUAL` | [11 月 27 日 · NVIDIA 平台驱动 DPC 分派现场，待复测](reports/2026/2026-11-28-memory-heatsink-bsod/report.md#0xd1) |
+| **`0x3B`** | `SYSTEM_SERVICE_EXCEPTION` | [11 月 28 日 · NTFS 访问违规，待复测](reports/2026/2026-11-28-memory-heatsink-bsod/report.md#0x3b) |
+
 ## 目录
 
 | 位置 | 用途 |
