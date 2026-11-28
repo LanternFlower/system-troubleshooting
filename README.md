@@ -8,6 +8,10 @@
 
 于是创建这个仓库，留下成功解决问题的思路，与一些尚未完全解决的疑难杂症，以供agent工作流参考
 
+------------------------------------------
+
+日志由ai分析聊天记录等做总结，暂时没有想到更完整的记录格式，后面可能还会再改改
+
 [按症状查找故障案例](INDEX.md)
 
 <a href="https://github.com/LanternFlower/system-troubleshooting">system-troubleshooting</a> © 2026 by <a href="https://github.com/LanternFlower">LanternFlower</a> is licensed under <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a><img src="https://mirrors.creativecommons.org/presskit/icons/cc.svg" alt="" style="max-width: 1em;max-height:1em;margin-left: .2em;"><img src="https://mirrors.creativecommons.org/presskit/icons/by.svg" alt="" style="max-width: 1em;max-height:1em;margin-left: .2em;"><img src="https://mirrors.creativecommons.org/presskit/icons/sa.svg" alt="" style="max-width: 1em;max-height:1em;margin-left: .2em;">
